@@ -1,0 +1,22 @@
+[
+  {"id": 822.33, "title": "Hamlet", "author": "William Shakespeare", "genre": "Tragedy", "word_count": 30066},
+  {"id": 813.54, "title": "To Kill a Mockingbird", "author": "Harper Lee", "genre": "Fiction", "word_count": 100388},
+  {"id": 823.91, "title": "1984", "author": "George Orwell", "genre": "Dystopian", "word_count": 88942},
+  {"id": 813.52, "title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "genre": "Classic", "word_count": 47094},
+  {"id": 292.13, "title": "The Odyssey", "author": "Homer", "genre": "Epic", "word_count": 120450},
+  {"id": 813.6, "title": "The Martian", "author": "Andy Weir", "genre": "Sci-Fi", "word_count": 108900},
+  {"id": 530.11, "title": "A Brief History of Time", "author": "Stephen Hawking", "genre": "Science", "word_count": 65000},
+  {"id": 940.54, "title": "The Diary of a Young Girl", "author": "Anne Frank", "genre": "Biography", "word_count": 82500},
+  {"id": 823.7, "title": "Pride and Prejudice", "author": "Jane Austen", "genre": "Romance", "word_count": 122189},
+  {"id": 813.54, "title": "The Catcher in the Rye", "author": "J.D. Salinger", "genre": "Fiction", "word_count": 73404},
+  {"id": 813.6, "title": "Circe", "author": "Madeline Miller", "genre": "Fantasy", "word_count": 115000},
+  {"id": 150.19, "title": "Man's Search for Meaning", "author": "Viktor Frankl", "genre": "Psychology", "word_count": 45000},
+  {"id": 823.92, "title": "The Road", "author": "Cormac McCarthy", "genre": "Dystopian", "word_count": 58702},
+  {"id": 510.9, "title": "The Joy of x", "author": "Steven Strogatz", "genre": "Mathematics", "word_count": 72000},
+  {"id": 813.6, "title": "Project Hail Mary", "author": "Andy Weir", "genre": "Sci-Fi", "word_count": 145000},
+  {"id": 823.91, "title": "Brave New World", "author": "Aldous Huxley", "genre": "Dystopian", "word_count": 64531},
+  {"id": 932.01, "title": "The Rise and Fall of Ancient Egypt", "author": "Toby Wilkinson", "genre": "History", "word_count": 185000},
+  {"id": 813.54, "title": "Beloved", "author": "Toni Morrison", "genre": "Fiction", "word_count": 84500},
+  {"id": 823.8, "title": "Dracula", "author": "Bram Stoker", "genre": "Horror", "word_count": 160450},
+  {"id": 811.52, "title": "The Waste Land", "author": "T.S. Eliot", "genre": "Poetry", "word_count": 3500}
+]
